@@ -1,5 +1,7 @@
 import random
 
+print("Welcome to Heads or Tails!")
+
 print("Tossing a coin...")
 heads = 0
 tails = 0
