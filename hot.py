@@ -1,6 +1,10 @@
 import random
 
 print("Welcome to Heads or Tails!")
+print("Let's play!")
+
+name = input("Who are you?\n> ")
+print(f"Hello, {name}!")
 
 print("Tossing a coin...")
 heads = 0
